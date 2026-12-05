@@ -14,6 +14,10 @@ I'm an Ethical Hacking & Cybersecurity student at Coventry University with a pas
 
 ### 🧰 Languages and Tools
 
+<img align="left" alt="Kali Linux" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kalilinux/kalilinux-original.svg" />
+<img align="left" alt="Autopsy" width="30px" style="padding-right:10px;" src="autopsy.png" />
+<img align="left" alt="Wireshark" width="30px" style="padding-right:10px;" src="https://cdn.simpleicons.org/wireshark/1679A7" />
+<img align="left" alt="Bash" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" />
 <img align="left" alt="Java" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
 <img align="left" alt="TypeScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />
 <img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
