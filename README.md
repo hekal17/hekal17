@@ -2,7 +2,7 @@
 
 **`Cybersecurity Student / Ethical Hacker`**
 
-I'm an Ethical Hacking & Cybersecurity student at Coventry University with a passion for digital forensics, problem-solving, and building cool projects. Outside of my studies, I'm diving into game development and malware analysis to expand my skills and explore cutting-edge tech.
+I'm an Ethical Hacking & Cybersecurity student at Coventry University with a passion for digital forensics, problem-solving, and open-source projects. Outside of my studies, I'm diving into game development and malware analysis to expand my skills and explore cutting-edge tech.
 
 🛡️ Always learning, experimenting, and working on new ideas!
 
